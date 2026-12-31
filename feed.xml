@@ -4,7 +4,8 @@
     <title>Healed But Hood</title>
     <link>https://github.com/jazzygonna/healed-but-hood-feed</link>
     <description>Healed But Hood is Janay Trevillion’s station in podcast form: Travel Daydreams, her music, interviews, THE CLOSING and THE DISH audio, and talk on travel and AI. From Healed But Hood Studios and Curate Your Best Life.</description>
-    <language>en-us</language>
+    <managingEditor>jazzytravelhacks@gmail.com (Janay Trevillion)</managingEditor>
+<language>en-us</language>
     <lastBuildDate>Wed, 30 Dec 2026 23:45:29 +0000</lastBuildDate>
     <itunes:author>Janay Trevillion</itunes:author>
     <itunes:summary>Travel Daydreams is a daily podcast of dreamy, sensory guided travel escapes from the Curated Passport Collective by Janay Trevillion. One slow, beautiful day in a new place, every day.</itunes:summary>
@@ -12,7 +13,8 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://jazzygonna.github.io/healed-but-hood-feed/cover.jpg"/>
     <image><url>https://jazzygonna.github.io/healed-but-hood-feed/cover.jpg</url><title>Healed But Hood</title><link>https://github.com/jazzygonna/travel-daydreams-feed</link></image>
-    <item>
+    <itunes:owner><itunes:name>Janay Trevillion</itunes:name><itunes:email>jazzytravelhacks@gmail.com</itunes:email></itunes:owner>
+<item>
       <title>Travel Daydreams: Rothenburg ob der Tauber, Germany</title>
       <description>Maya and Jordan drift to Rothenburg ob der Tauber, Germany in winter: snow on red rooftops, a crisp Schneeball pastry, a walk along the medieval town wall, the glowing Christmas Museum, and a lantern lit round with the Night Watchman above the Tauber River.</description>
       <pubDate>Wed, 30 Dec 2026 13:25:40 +0000</pubDate>
